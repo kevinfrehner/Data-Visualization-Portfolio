@@ -33,23 +33,23 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kevin Frehner’s CV",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Computer Science Student | Aspiring AI and Machine Learning Engineer\n\nkevinfrehner12@gmail.com | LinkedIn | GitHub\n\n\n\nComputer Science student at Brigham Young University–Idaho with an emphasis in Machine Learning and hands-on project experience in Python, neuroevolution, and full-stack application development.\nInterested in applying programming, analytical, and problem-solving skills to artificial intelligence and machine learning engineering.\n\n\nPython, machine learning, neuroevolution, object-oriented programming, full-stack development, and data analysis.\n\n\n\nArtificial intelligence, evolutionary algorithms, automation, predictive modeling, and software engineering.\n\n\n\n\nExpected April 2027 Brigham Young University–Idaho\n\nBachelor of Science in Computer Science\nEmphasis in Machine Learning\nGPA: 3.19\nRelevant coursework: Machine Learning, Algorithms and Complexity, Data Visualization, and Applied Calculus: Data Analysis\n\nJune 2023 Independence High School, Bakersfield, CA\n\nHigh School Diploma\n\n\n\n\n\n\n\nPython\nC#\nJavaScript\nSQL\n\n\n\n\n\nNumPy\nscikit-learn\nJupyter Notebook\nNEAT (NeuroEvolution of Augmenting Topologies)\nPolars\nGoogle Colab\n\n\n\n\n\nReact\nVite\nHTML\nCSS\nJSON\nFirebase\nResponsive web design\n\n\n\n\n\nGit and GitHub\nObject-oriented programming\nSQL databases\nAutomation\nProblem-solving and analytical skills\n\n\n\n\n\nAdaptability in high-stress environments\nInterpersonal and customer communication\nAttention to detail\nMaintaining professionalism under difficult circumstances\n\n\n\n\n\n\n\nPython, Pygame, NEAT\nView GitHub Repository\n\nBuilt a Flappy Bird game agent that learns to play through neuroevolution using the NEAT module.\nDeveloped the project in Python using Pygame, iteratively evolving the agent to improve game performance.\nImplemented object-oriented programming principles.\nDeveloped game mechanics, including gravity, bird rotation, and collision detection.\n\n\n\n\nReact, Vite, Firebase\nView GitHub Repository\n\nContributed to the development of front-end and back-end components of a full-stack web application.\nUsed Firebase to store user chats, images, profile pictures, and private rooms.\nApplied web development skills while contributing to an existing application codebase.\nDeveloped experience with Git and collaborative version control.\nCreated public and private communication channels that allowed users to interact in real time.\n\n\n\n\n\nApril 2025 - September 2025 BSMART, Bakersfield, CA\nPhysical Therapy Aide\n\nMaintained confidentiality of patient information in accordance with HIPAA requirements and assisted with patient-data purging.\nScheduled appointments for 40+ incoming patients, collected information, reviewed referrals, and coordinated with healthcare agencies.\nSupported patients across age groups and applied prescribed pain-management techniques to 20+ patients per day.\n\nMarch 2023 - September 2023 Cubbies Pizza, Bakersfield, CA\nKitchen Porter\n\nOrganized supplies and prepared workstations for incoming shifts, reducing management workload.\nMaintained sanitation and food-safety standards during busy service periods.\n\nFebruary 2022 - July 2022 America’s Tire, Bakersfield, CA\nTire Service Technician\n\nBalanced and rotated tires on 10–12 vehicles per day while following company and OSHA safety guidelines.\nInspected tires for damage and wear, using attention to detail to support customer safety and service recommendations."
   },
   {
     "objectID": "resume.html#currently",
     "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kevin Frehner’s CV",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Computer Science student at Brigham Young University–Idaho with an emphasis in Machine Learning and hands-on project experience in Python, neuroevolution, and full-stack application development.\nInterested in applying programming, analytical, and problem-solving skills to artificial intelligence and machine learning engineering.\n\n\nPython, machine learning, neuroevolution, object-oriented programming, full-stack development, and data analysis.\n\n\n\nArtificial intelligence, evolutionary algorithms, automation, predictive modeling, and software engineering."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kevin Frehner’s CV",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Expected April 2027 Brigham Young University–Idaho\n\nBachelor of Science in Computer Science\nEmphasis in Machine Learning\nGPA: 3.19\nRelevant coursework: Machine Learning, Algorithms and Complexity, Data Visualization, and Applied Calculus: Data Analysis\n\nJune 2023 Independence High School, Bakersfield, CA\n\nHigh School Diploma"
   },
   {
     "objectID": "resume.html#awards",
@@ -363,5 +363,26 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Kevin Frehner’s CV",
+    "section": "",
+    "text": "Python\nC#\nJavaScript\nSQL\n\n\n\n\n\nNumPy\nscikit-learn\nJupyter Notebook\nNEAT (NeuroEvolution of Augmenting Topologies)\nPolars\nGoogle Colab\n\n\n\n\n\nReact\nVite\nHTML\nCSS\nJSON\nFirebase\nResponsive web design\n\n\n\n\n\nGit and GitHub\nObject-oriented programming\nSQL databases\nAutomation\nProblem-solving and analytical skills\n\n\n\n\n\nAdaptability in high-stress environments\nInterpersonal and customer communication\nAttention to detail\nMaintaining professionalism under difficult circumstances"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Kevin Frehner’s CV",
+    "section": "",
+    "text": "Python, Pygame, NEAT\nView GitHub Repository\n\nBuilt a Flappy Bird game agent that learns to play through neuroevolution using the NEAT module.\nDeveloped the project in Python using Pygame, iteratively evolving the agent to improve game performance.\nImplemented object-oriented programming principles.\nDeveloped game mechanics, including gravity, bird rotation, and collision detection.\n\n\n\n\nReact, Vite, Firebase\nView GitHub Repository\n\nContributed to the development of front-end and back-end components of a full-stack web application.\nUsed Firebase to store user chats, images, profile pictures, and private rooms.\nApplied web development skills while contributing to an existing application codebase.\nDeveloped experience with Git and collaborative version control.\nCreated public and private communication channels that allowed users to interact in real time."
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Kevin Frehner’s CV",
+    "section": "",
+    "text": "April 2025 - September 2025 BSMART, Bakersfield, CA\nPhysical Therapy Aide\n\nMaintained confidentiality of patient information in accordance with HIPAA requirements and assisted with patient-data purging.\nScheduled appointments for 40+ incoming patients, collected information, reviewed referrals, and coordinated with healthcare agencies.\nSupported patients across age groups and applied prescribed pain-management techniques to 20+ patients per day.\n\nMarch 2023 - September 2023 Cubbies Pizza, Bakersfield, CA\nKitchen Porter\n\nOrganized supplies and prepared workstations for incoming shifts, reducing management workload.\nMaintained sanitation and food-safety standards during busy service periods.\n\nFebruary 2022 - July 2022 America’s Tire, Bakersfield, CA\nTire Service Technician\n\nBalanced and rotated tires on 10–12 vehicles per day while following company and OSHA safety guidelines.\nInspected tires for damage and wear, using attention to detail to support customer safety and service recommendations."
   }
 ]

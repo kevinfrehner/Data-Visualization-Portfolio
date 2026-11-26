@@ -1,89 +1,138 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kevin Frehner's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Kevin Frehner
+
+Computer Science Student | Aspiring AI and Machine Learning Engineer
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:kevinfrehner12@gmail.com">kevinfrehner12@gmail.com</a>
+| <a href="https://www.linkedin.com/in/kevinfrehner">LinkedIn</a>
+| <a href="https://github.com/kevinfrehner">GitHub</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Computer Science student at Brigham Young University–Idaho with an emphasis in Machine Learning and hands-on project experience in Python, neuroevolution, and full-stack application development.
+
+Interested in applying programming, analytical, and problem-solving skills to artificial intelligence and machine learning engineering.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Python, machine learning, neuroevolution, object-oriented programming, full-stack development, and data analysis.
 
+### Technical Interests
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Artificial intelligence, evolutionary algorithms, automation, predictive modeling, and software engineering.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected April 2027`
+__Brigham Young University–Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor of Science in Computer Science
+- Emphasis in Machine Learning
+- GPA: 3.19
+- Relevant coursework: Machine Learning, Algorithms and Complexity, Data Visualization, and Applied Calculus: Data Analysis
 
-- Sizar
+`June 2023`
+__Independence High School__, Bakersfield, CA
 
-`1667 - death`
-__Trinity College, Cambridge__
+- High School Diploma
 
-- Fellow
+## Technical Skills
 
+### Programming Languages
 
+- Python
+- C#
+- JavaScript
+- SQL
 
-## Awards
+### Artificial Intelligence and Machine Learning
 
-`2012`
-President, *Royal Society*, London, UK
+- NumPy
+- scikit-learn
+- Jupyter Notebook
+- NEAT (NeuroEvolution of Augmenting Topologies)
+- Polars
+- Google Colab
 
-Associate, *French Academy of Science*, Paris, France
+### Web Development
 
+- React
+- Vite
+- HTML
+- CSS
+- JSON
+- Firebase
+- Responsive web design
 
+### Software Development
 
-## Publications
+- Git and GitHub
+- Object-oriented programming
+- SQL databases
+- Automation
+- Problem-solving and analytical skills
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+### Professional Skills
 
-### Journals
+- Adaptability in high-stress environments
+- Interpersonal and customer communication
+- Attention to detail
+- Maintaining professionalism under difficult circumstances
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+## Projects
 
-`1669`
-Lectiones opticæ.
+### NEAT Flappy Bird
 
-etc. etc. etc.
+__Python, Pygame, NEAT__
 
-### Patents
+[View GitHub Repository](https://github.com/kevinfrehner/NEATFlappyBird)
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Built a Flappy Bird game agent that learns to play through neuroevolution using the NEAT module.
+- Developed the project in Python using Pygame, iteratively evolving the agent to improve game performance.
+- Implemented object-oriented programming principles.
+- Developed game mechanics, including gravity, bird rotation, and collision detection.
 
+### Bulletiin — Full-Stack Application
 
-## Occupation
+__React, Vite, Firebase__
 
-`1600`
-__Royal Mint__, London
+[View GitHub Repository](https://github.com/kevinfrehner/Bulletiin)
 
-- Warden
-- Minted coins
+- Contributed to the development of front-end and back-end components of a full-stack web application.
+- Used Firebase to store user chats, images, profile pictures, and private rooms.
+- Applied web development skills while contributing to an existing application codebase.
+- Developed experience with Git and collaborative version control.
+- Created public and private communication channels that allowed users to interact in real time.
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+## Professional Experience
 
+`April 2025 - September 2025`
+__BSMART__, Bakersfield, CA
 
+*Physical Therapy Aide*
 
-<!-- ### Footer
+- Maintained confidentiality of patient information in accordance with HIPAA requirements and assisted with patient-data purging.
+- Scheduled appointments for 40+ incoming patients, collected information, reviewed referrals, and coordinated with healthcare agencies.
+- Supported patients across age groups and applied prescribed pain-management techniques to 20+ patients per day.
 
-Last updated: May 2013 -->
+`March 2023 - September 2023`
+__Cubbies Pizza__, Bakersfield, CA
+
+*Kitchen Porter*
+
+- Organized supplies and prepared workstations for incoming shifts, reducing management workload.
+- Maintained sanitation and food-safety standards during busy service periods.
+
+`February 2022 - July 2022`
+__America's Tire__, Bakersfield, CA
+
+*Tire Service Technician*
+
+- Balanced and rotated tires on 10–12 vehicles per day while following company and OSHA safety guidelines.
+- Inspected tires for damage and wear, using attention to detail to support customer safety and service recommendations.
